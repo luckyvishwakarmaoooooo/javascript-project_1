@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Editor App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Editor App</h1>
+
+<div class="editor">
+    <input type="file" id="upload" accept="image/*">
+
+    <div class="image-container">
+        <img id="image">
+    </div>
+
+    <div class="controls">
+        <label>Blur</label>
+        <input type="range" id="blur" min="0" max="10" value="0">
+
+        <label>Brightness</label>
+        <input type="range" id="brightness" min="50" max="150" value="100">
+
+        <label>Saturation</label>
+        <input type="range" id="saturation" min="0" max="200" value="100">
+
+        <label>Shadow</label>
+        <input type="range" id="shadow" min="0" max="30" value="0">
+
+        <button id="rotate">Rotate</button>
+        <button id="flipH">Flip Horizontal</button>
+        <button id="flipV">Flip Vertical</button>
+        <button id="crop">Crop</button>
+        <button id="download">Download</button>
+        <button id="reset">Reset</button>
+    </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
+
+</body>
+</html>

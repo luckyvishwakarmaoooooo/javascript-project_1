@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #84fab0, #8fd3f4);
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    animation: fadeIn 1.5s ease;
+}
+
+.editor {
+    background: white;
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 12px;
+    animation: slideUp 1s ease;
+}
+
+.image-container {
+    margin: 15px 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.controls label {
+    display: block;
+    margin-top: 10px;
+}
+
+.controls input,
+.controls button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+button {
+    padding: 8px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(30px); }
+    to { transform: translateY(0); }
+}
